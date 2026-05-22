@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alternative Voyage</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="landing">
+      <section class="left">
+        <header class="logo-row">
+          <span class="logo-icon">◈</span>
+          <div class="logo-text">
+            <div class="logo-primary">Alternative</div>
+            <div class="logo-secondary">voyage</div>
+          </div>
+        </header>
+
+        <h1>Descubra el lugar más<br />atractivo Belleza natural</h1>
+
+        <div class="airline-strip" aria-label="Aerolíneas">
+          <span>icanAirlines</span>
+          <span>jetBlue</span>
+          <span>QATAR</span>
+          <span>Alaska</span>
+          <span>SPIRIT</span>
+        </div>
+
+        <section class="benefits" aria-label="Beneficios">
+          <article class="benefit">
+            <div class="benefit-icon">✦</div>
+            <h3>Años de experiencia</h3>
+            <p>Planifica tu viaje con expertos fácilmente.</p>
+          </article>
+          <article class="benefit">
+            <div class="benefit-icon">✈</div>
+            <h3>Reserva rápida y sencilla</h3>
+            <p>Completa tus reservas con nosotros sin complicaciones.</p>
+          </article>
+          <article class="benefit">
+            <div class="benefit-icon">◷</div>
+            <h3>Asistencia 24*7</h3>
+            <p>Contacta con nuestro equipo en cualquier momento.</p>
+          </article>
+        </section>
+      </section>
+
+      <section class="right">
+        <nav class="top-nav">
+          <a href="#">Vuelo</a>
+          <a href="#">Sobre nosotros</a>
+          <a href="#">contacto</a>
+          <div class="phone">
+            <span>Llámenos 24/7 para Soporte</span>
+            <strong>+34-91-954-6741</strong>
+          </div>
+        </nav>
+
+        <form class="booking-card" aria-label="Formulario de búsqueda">
+          <div class="trip-choice">
+            <label><input type="radio" name="trip" checked /> Ida y vuelta</label>
+            <label><input type="radio" name="trip" /> Solo ida</label>
+          </div>
+
+          <label class="field">
+            <span>De</span>
+            <input type="text" />
+          </label>
+
+          <label class="field">
+            <span>A</span>
+            <input type="text" value="JFK - New York, United States" />
+          </label>
+
+          <div class="field-row">
+            <label class="field compact">
+              <span>Salir</span>
+              <input type="text" value="Fri, Jan 30" />
+            </label>
+            <label class="field compact">
+              <span>Devolver</span>
+              <input type="text" value="Sat, Jan 31" />
+            </label>
+          </div>
+
+          <label class="field">
+            <span>Viajeros y clase</span>
+            <input type="text" value="1 Travellers, Economy" />
+          </label>
+
+          <button type="submit">Buscar</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
